@@ -1,4 +1,6 @@
+
 User-agent: *
 Allow: /
 
-Sitemap: https://mrhorroryt672-dev.github.io/All.com/sitemap.xml
+Sitemap: https://dvcooper.netlify.app/sitemap.xml
+
